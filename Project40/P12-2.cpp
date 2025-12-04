@@ -10,7 +10,7 @@ void pressEnterToContinue(); bool readFromFile(string filename);
 
 
 int main() {
-
+    //
     string datafile;
     string word;
 
